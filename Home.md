@@ -6,7 +6,7 @@
 
 (用 <a href="https://www.processon.com" target="_blank">`Process`</a> 在线画图工具画的)
 
-![eg01](./src/assets/eg01.jpg)
+![eg01](https://github.com/Mario34/vue-waterfall/blob/master/src/assets/eg01.jpg?raw=true)
 
 ##### 说明
 
